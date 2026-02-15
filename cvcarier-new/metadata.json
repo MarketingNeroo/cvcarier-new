@@ -1,0 +1,8 @@
+{
+  "name": "cvcarier-new",
+  "description": "A high-performance landing page for an exclusive AI-driven CV distribution system connected to 4,450 firms in Turkey.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
